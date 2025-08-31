@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="Weather.css">
+</head>
+
+<body>
+    <div class="card">
+        <div class="first-div">
+            <input class="Seach-f" type="text" placeholder="Enter your city">
+            <button class="Search">
+                <img src="Weather_img/search.png" alt="">
+            </button>
+        </div>
+        <div class="error">
+            <p>Invalid City Name</p>
+        </div>
+        <div class="weather01">
+            <div class="weather_img">
+                <img class="Search-img" src="Weather_img/rain.png" alt="">
+                <p class="temp">22.3</p>
+                <h2 class="city">Bangaluru</h2>
+            </div>
+            <div class="last-div">
+                <div class="leftdiv">
+                    <div class="humidity-image">
+                        <img src="Weather_img/humidity.png" alt="">
+                    </div>
+                    <div class="humidity-per">
+                        <p class="humi-js">53%</p>
+                        <p id="humi-font">Humidity</p>
+                    </div>
+                </div>
+                <div class="right-div">
+                    <div class="wind-speed-image">
+                        <img src="Weather_img/wind.png" alt="">
+                    </div>
+                    <div class="wind-speed-meter">
+                        <p class="wind-info">5.66km/h</p>
+                        <p id="Wind-font">Wind speed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="Weather.js"></script>
+</body>
+
+</html>

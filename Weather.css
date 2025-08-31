@@ -1,0 +1,141 @@
+* {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(41, 54, 70);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: auto;
+}
+
+.card {
+    display: block;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid rgb(221, 255, 0);
+    margin: 100px;
+    padding: 50px;
+    border-radius: 80px 0px;
+    height: 590px;
+    width: 480px;
+    background-color: rgb(52, 60, 73);
+    color: white;
+    box-shadow: 8px 6px 40px 10px;
+}
+
+.first-div .Seach-f {
+    border: 3px solid yellow;
+    border-radius: 20px;
+    padding: 6px;
+    margin: 10px;
+    width: 400px;
+    height: 39px;
+}
+
+.first-div {
+    display: flex;
+    justify-content: space-around;
+}
+
+.Search {
+    height: 2rem;
+    margin-top: 8px;
+    border-radius: 15px;
+    border: 3px solid yellow;
+    width: 55px;
+    height: 40px;
+    margin-left: 10px;
+}
+
+.Search img {
+    width: 15px;
+    height: 15px;
+    background: none;
+    background: rgb(255, 255, 255);
+}
+
+.Search:hover {
+    transform: scale(1.1);
+    transition: 0.1s;
+}
+
+.temp,
+.city {
+    text-align: center;
+    font-size: 50px;
+}
+
+.last-div {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 50px;
+    gap: 10px;
+    font-size: 80px;
+}
+
+.leftdiv {
+    width: 50%;
+    display: flex;
+    justify-content: space-evenly;
+    margin-right: 10px;
+}
+
+.right-div {
+    width: 50%;
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 8px;
+}
+
+.Search-img {
+    width: 150px;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 90px;
+}
+
+.leftdiv .humidity-per {
+    font-size: 25px;
+    margin-top: 10px;
+}
+
+.leftdiv .humidity-image {
+    margin-right: 10px;
+}
+
+.right-div .wind-speed-meter {
+    font-size: 25px;
+    display: inline-block;
+    margin-left: 11px;
+}
+
+#Wind-font {
+    font-size: 19px;
+    margin-top: 10px;
+}
+
+#humi-font {
+    font-size: 19px;
+    margin-top: 10px;
+}
+
+.error {
+    text-align: left;
+    margin: 10px;
+    font-size: 14px;
+    margin-top: 10px;
+    margin-left: 22px;
+    display: none;
+    /* 👈 hidden initially */
+    color: rgb(221, 217, 0);
+    font-size: 14px;
+    margin: 10px 0 0 22px;
+    font-weight: bold;
+}
